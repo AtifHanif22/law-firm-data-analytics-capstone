@@ -1,0 +1,11 @@
+matter_id,client_id,open_year,law_type,billing_city,client_type
+DEMO-M001,DEMO-C001,2024,DEMO-A,Demo City A,Individual
+DEMO-M002,DEMO-C001,2025,DEMO-A,Demo City A,Individual
+DEMO-M003,DEMO-C002,2024,DEMO-B,Demo City B,Company / Entity
+DEMO-M004,DEMO-C003,2025,DEMO-A,Demo City A,Joint (2+ people)
+DEMO-M005,DEMO-C004,2025,DEMO-C,,Unclear - review
+DEMO-M006,DEMO-C005,2026,DEMO-B,Demo City B,Individual
+DEMO-M007,DEMO-C005,2026,DEMO-A,Demo City B,Individual
+DEMO-M008,DEMO-C005,2026,DEMO-C,Demo City B,Individual
+DEMO-M009,DEMO-C006,2026,DEMO-A,Demo City C,Company / Entity
+DEMO-M010,DEMO-C007,2026,DEMO-B,Demo City C,Individual

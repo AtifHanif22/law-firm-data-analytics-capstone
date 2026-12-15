@@ -1,0 +1,11 @@
+# Prevent accidental disclosure of confidential source or working files
+*.xlsx
+*.xls
+*.pbix
+*.pbit
+*.parquet
+*.zip
+.env
+private/
+raw/
+__pycache__/

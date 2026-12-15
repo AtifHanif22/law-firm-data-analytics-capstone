@@ -1,0 +1,22 @@
+category,label,count,unit
+client_engagement,Repeat clients,574,distinct client IDs
+client_engagement,Single-matter clients,1711,distinct client IDs
+client_engagement,Total clients,2285,distinct client IDs
+matter_volume,Total matters,3372,distinct matter IDs
+law_type,REP,1547,distinct matter IDs
+law_type,MAT,420,distinct matter IDs
+law_type,EST,409,distinct matter IDs
+law_type,CORP,322,distinct matter IDs
+law_type,Other,674,distinct matter IDs
+billing_city,Milton,1090,distinct matter IDs
+billing_city,Mississauga,351,distinct matter IDs
+billing_city,Oakville,292,distinct matter IDs
+billing_city,Burlington,174,distinct matter IDs
+billing_city,Toronto,157,distinct matter IDs
+billing_city,Other known,1045,distinct matter IDs
+billing_city,Unknown,263,distinct matter IDs
+open_year,2024,163,distinct matter IDs
+open_year,2025,98,distinct matter IDs
+open_year,2026 (through Nov 2),118,distinct matter IDs
+data_quality,Detailed log entries,7808,entries
+data_quality,Review flag entries,263,entries
