@@ -32,4 +32,4 @@ Grain: one matter per row. Matter No. uniquely identifies matters; Client ID can
 | Phone Notes | Text | Non-number notes; restricted |
 | Source Row | Integer | Audit trace to source row; restricted |
 
-The public synthetic sample contains matter_id, client_id, open_year, law_type, billing_city and client_type. IDs, city labels, codes and rows are invented; one missing city illustrates missingness.
+The public portfolio includes aggregate results only; the original record-level fields remain restricted.

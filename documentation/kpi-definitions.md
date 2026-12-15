@@ -14,20 +14,8 @@ Full history through November 2, 2026.
 | Missing city | Blank city rows / matter rows | 7.80% |
 | Missing country | Blank country rows / matter rows | 7.00% |
 
-## Suggested DAX logic
-The following illustrative measures are prepared for the portfolio, not exported from the original PBIX. Test in Power BI with the intended filters.
-
-    Total Matters = DISTINCTCOUNT('Clean Data'[Matter No.])
-    Total Clients = DISTINCTCOUNT('Clean Data'[Client ID])
-    Repeat Clients =
-        COUNTROWS(
-            FILTER(VALUES('Clean Data'[Client ID]),
-                   CALCULATE([Total Matters]) > 1)
-        )
-    Single Matter Clients = [Total Clients] - [Repeat Clients]
-    Repeat Client Rate = DIVIDE([Repeat Clients], [Total Clients])
-
-These assume nonblank IDs, as verified in Clean Data. Format the rate as a percentage. Counts reflect active filter context, so agree on a consistent observation period.
+## Counting approach
+Use distinct matter IDs for matters and distinct client IDs for clients. To identify repeat clients, count distinct matters for each client ID and classify clients with two or more matters. Define the reporting period clearly and use consistent filters. These definitions summarize the project's KPI logic.
 
 ## Quality findings
 - Page 1 law-type chart labeled matters shows 1,040 for REP, matching distinct clients rather than 1,547 distinct matters. Rename it or use distinct Matter No.; the portfolio reconstruction uses matter counts.

@@ -1,51 +1,56 @@
 # Law Firm Data Analytics Capstone
 
-**Atif Hanif · Fanshawe College · MGMT-6219 · Riipen industry project · Fall 2026**
+Atif Hanif — MGMT-6219, Fanshawe College, Fall 2026  
+Riipen industry project
 
 ## About the project
-Our team partnered with a Canadian law firm to explore how client and legal matter records could inform service improvement. The original customer-feedback objective was refined because no survey ratings were available. We analyzed historical engagement, matter volume, billing geography and data quality instead. The team prepared a cleaned Excel workbook, two interactive Power BI pages, an analytical report and a presentation.
 
-The dataset spans December 1999 to November 2, 2026. A row represents a legal matter, not a unique client.
+Our group worked with a law firm to understand client activity and identify opportunities to improve its services. The original goal was to analyze customer feedback, but the available data did not include actual feedback or satisfaction scores. We focused on client engagement, legal matters, billing locations and data quality.
+
+We prepared a cleaned Excel workbook, a Power BI dashboard with two pages, a final report and a presentation. The records cover December 1999 to November 2, 2026.
 
 ## My role
-I was the **Report & Strategy Lead**, responsible for content integration, recommendations and quality checks. I co-owned planning and scope definition and collaborated on the final deliverables. ETL, descriptive analysis and dashboard development were collective team work; I do not claim sole authorship.
 
-## Key skills and tools
-- **Excel and ETL:** profiling, standardization, feature derivation and audit logs — [workflow](documentation/etl-workflow.md), [data dictionary](documentation/data-dictionary.md).
-- **Descriptive analytics and quality assurance:** distinct counts, frequencies, shares and comparable periods — [KPI definitions](documentation/kpi-definitions.md), [aggregate evidence](data/verified-aggregate-results.csv).
-- **Power BI and data storytelling:** KPI cards, charts and slicers — [dashboard evidence](dashboard/README.md).
-- **Business strategy:** evidence-based recommendations and limitations — [report summary](reports/project-summary.md).
-- **Data governance and reproducibility:** [synthetic sample](data/synthetic-matters.csv), [commented Python validation example](analysis/validate_sample.py). The script is a portfolio demonstration, not original team ETL code.
+My assigned role was **Report & Strategy Lead**. My main responsibilities were to combine the team's findings, develop recommendations and support quality checks. I also shared responsibility for project planning and scope definition. The data cleaning, analysis and dashboard were completed collaboratively by the group.
+
+## Skills and tools
+
+- Microsoft Excel: data preparation, data cleaning and classification — [ETL workflow](documentation/etl-workflow.md).
+- Power BI: KPI cards, charts, filters and dashboards — [dashboard evidence](dashboard/README.md).
+- Descriptive analytics: counts, percentages and trend analysis — [aggregate results](data/verified-aggregate-results.csv).
+- Data quality: checking client IDs, matter numbers and missing values — [KPI definitions](documentation/kpi-definitions.md).
+- Reporting and data storytelling: interpreting findings and making recommendations — [project summary](reports/project-summary.md).
+- Data governance: documenting fields and protecting confidential information — [data dictionary](documentation/data-dictionary.md).
 
 ## Project highlights
-- **3,372 distinct legal matters** associated with **2,285 distinct client IDs**; 574 had multiple matters (25.1%), while 1,711 had only one. Repeat activity indicates engagement, not measured satisfaction.
-- **1,547 matters (45.9%)** used the REP law-type code. Code meaning requires client confirmation; the concentration supports demand-planning discussions.
-- **1,090 matters (32.3%)** recorded Milton as the billing city; this is a billing location, not necessarily where service was delivered.
-- **7,808 logged cell changes and 263 review-flag entries** demonstrate traceability; flags are not necessarily unique matters.
-- Two Power BI pages supported engagement and geographic analysis. Quality review identified a law-type chart that counted clients under a matter-count label; the verified chart below uses the correct grain.
+
+- Our dataset contained **3,372 distinct legal matters and 2,285 distinct client IDs**.
+- 574 clients had more than one recorded matter, representing 25.1% of all client IDs. This shows repeat activity, not customer satisfaction.
+- REP was the most common law-type code with 1,547 matters (45.9%). Its business definition needs to be confirmed.
+- Milton was the most common recorded billing city with 1,090 matters (32.3%).
+- The workbook documented 7,808 changes and 263 review-flag entries. The review flags identify issues that still need attention.
 
 ## Dashboard evidence
-![Verified aggregate findings](dashboard/verified-insights.png)
 
-*Portfolio reconstruction from verified Clean Data results, not a replacement for the original interactive Power BI report.*
+![KPI cards from the original Power BI dashboard](dashboard/power-bi-kpis.png)
 
-![Original Power BI KPI excerpt](dashboard/power-bi-kpis.png)
+![Repeat and single-matter clients from the original dashboard](dashboard/power-bi-engagement.png)
 
-*Original page 2 KPI excerpt, cropped to exclude unnecessary detail.*
+See the [dashboard folder](dashboard/) for a separate summary chart prepared for the portfolio using the verified workbook totals. The chart is not an original Power BI screenshot.
 
-## How to navigate
+## How to navigate the repository
+
 | Folder | Contents |
 |---|---|
-| [dashboard/](dashboard/) | Original aggregate excerpts and corrected static visual |
-| [data/](data/) | Verified aggregated results and entirely synthetic sample |
-| [documentation/](documentation/) | ETL, dictionary, KPI logic, quality and privacy notes |
-| [analysis/](analysis/) | Reproducible sample validation in Python |
-| [reports/](reports/) | Employer-facing summary and recommendations |
+| [dashboard/](dashboard/) | Original dashboard excerpts and a separate summary chart |
+| [data/](data/) | Aggregated results from the cleaned workbook |
+| [documentation/](documentation/) | Data preparation steps, dictionary, KPI definitions and quality notes |
+| [reports/](reports/) | Summary of findings and business recommendations |
 
 ## Privacy and client note
-Client permission for portfolio sharing was confirmed by the portfolio author. This repository uses minimum necessary aggregates and synthetic records. Identifiable original and cleaned records, names, contact details, exact addresses, free-text matter descriptions, staff-level records, detailed audit logs and the data-bearing PBIX are not published. Smaller groups are not shown individually. The original interactive file remains available through authorized project channels only.
+
+Client permission for portfolio sharing was obtained. To protect confidentiality, the original dataset, cleaned record-level workbook and Power BI file containing underlying client data are not included. Only aggregated results and selected dashboard excerpts are shared; names, exact addresses, phone numbers and matter descriptions are excluded.
 
 ## Acknowledgements
-Group 1, MGMT-6219 Data Analytics Capstone, Fanshawe College, Professor Ellen Husk, and the Riipen industry partner. This is an individual portfolio of a collaborative project, with additional portfolio-specific documentation and examples.
 
-**GitHub:** [AtifHanif22](https://github.com/AtifHanif22)
+This project was completed by Group 1 in the MGMT-6219 Data Analytics Capstone course at Fanshawe College through Riipen. The portfolio documents our team's work and my assigned responsibilities.

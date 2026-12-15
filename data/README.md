@@ -1,6 +1,5 @@
 # Data artifacts
 
-- [verified-aggregate-results.csv](verified-aggregate-results.csv): aggregated results reconciled against the authorized cleaned workbook. No individual records are included. Smaller groups are combined.
-- [synthetic-matters.csv](synthetic-matters.csv): invented demonstration data. No row represents a real client or matter.
+[verified-aggregate-results.csv](verified-aggregate-results.csv) contains aggregate counts calculated from the cleaned project workbook. It includes client engagement, matter counts by law type and billing city, recent opening-year totals and data-quality log counts.
 
-Run the [sample validation script](../analysis/validate_sample.py) to demonstrate the distinct-count logic without confidential data.
+The original and cleaned record-level workbooks are not included for confidentiality. Smaller categories are grouped where appropriate. These are actual project aggregates, not invented sample records.
